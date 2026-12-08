@@ -14,7 +14,7 @@
 #if defined ( CONSOLE_FRAMEBUFFER )
 #undef CONSOLE_FRAMEBUFFER
 #endif
-#define CONSOLE_FRAMEBUFFER ( CONSOLE_USAGE_ALL & ~CONSOLE_USAGE_LOG & ~CONSOLE_USAGE_DEBUG ) /* Graphical framebuffer console */
+#define CONSOLE_FRAMEBUFFER //( CONSOLE_USAGE_ALL & ~CONSOLE_USAGE_LOG & ~CONSOLE_USAGE_DEBUG ) /* Graphical framebuffer console */
 
 #undef	KEYBOARD_MAP
 #define KEYBOARD_MAP dynamic
